@@ -23,7 +23,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#157878">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <link rel="stylesheet" href="/assets/css/style.css?v=1ac1030950b8935fdaab51ad79e888d122bf7c74">
+    <link rel="stylesheet" href="/assets/css/style.css?v=74d693abb71549f6f80ee2d64e4ecfa94cd85d02">
     <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
 
 <!-- Setup Google Analytics -->
@@ -376,8 +376,18 @@ Docker Desktop の更新でメニュー構成が変わることがあるので�
 
 <h3 id="953-認証">9.5.3 認証</h3>
 
-<p><strong>この節は Windows / Mac 共通である。</strong> インストール後に認証を済ませておく。
-Windows では <strong>Ubuntu の中で</strong>実行する。</p>
+<p><strong>この節は Windows / Mac 共通である。</strong> Windows では <strong>Ubuntu の中で</strong>実行する。</p>
+
+<p>認証（ログイン）は一度済ませれば、その後は繰り返す必要がない。
+<strong>まず、すでにログインしているかを確認する。</strong></p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>gh auth status
+</code></pre></div></div>
+
+<p><code class="language-plaintext highlighter-rouge">Logged in to github.com</code> と表示されれば、認証は済んでいる。<strong>この節はここで終わりである。</strong>
+<code class="language-plaintext highlighter-rouge">gh auth login</code> をやり直す必要はない。</p>
+
+<p>表示されない場合だけ、以下を実行してログインする。</p>
 
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>gh auth login
 </code></pre></div></div>
@@ -390,11 +400,7 @@ Windows では <strong>Ubuntu の中で</strong>実行する。</p>
   <li>ブラウザが自動で開くので、コードを入力して認証を完了する</li>
 </ol>
 
-<p>以下で確認できる。バージョン情報と <code class="language-plaintext highlighter-rouge">Logged in to github.com</code> が表示されれば完了である。</p>
-
-<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>gh --version
-gh auth status
-</code></pre></div></div>
+<p>終わったら、もう一度 <code class="language-plaintext highlighter-rouge">gh auth status</code> を実行する。<code class="language-plaintext highlighter-rouge">Logged in to github.com</code> が表示されれば完了である。</p>
 
 
       <footer class="site-footer">

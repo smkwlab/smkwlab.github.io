@@ -68,8 +68,9 @@ echo  1. Docker Desktop: Settings - Resources -
 echo     WSL Integration. Enable Ubuntu and press Apply.
 echo     Without it, "docker" is not found inside Ubuntu.
 echo.
-echo  2. Open Ubuntu and run "gh auth login" to
-echo     authenticate the GitHub CLI.
+echo  2. Open Ubuntu and run "gh auth status".
+echo     Only if it does not say "Logged in",
+echo     run "gh auth login".
 echo ======================================================
 pause
 exit /b 0

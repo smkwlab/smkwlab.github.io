@@ -23,7 +23,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#157878">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <link rel="stylesheet" href="/assets/css/style.css?v=1ac1030950b8935fdaab51ad79e888d122bf7c74">
+    <link rel="stylesheet" href="/assets/css/style.css?v=74d693abb71549f6f80ee2d64e4ecfa94cd85d02">
     <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
 
 <!-- Setup Google Analytics -->
@@ -71,7 +71,7 @@
 
 <ol>
   <li>Docker Desktop の WSL 統合を確認する（<a href="./#94-docker-desktop-の-wsl-統合を確認するwindows-のみ">9.4 章</a>）</li>
-  <li>Ubuntu を開き、<code class="language-plaintext highlighter-rouge">gh auth login</code> で認証する（<a href="./#953-認証">9.5.3 章</a>）</li>
+  <li>Ubuntu を開き、GitHub CLI にログインしているか <code class="language-plaintext highlighter-rouge">gh auth status</code> で確認する。ログインしていない場合だけ <code class="language-plaintext highlighter-rouge">gh auth login</code> で認証する（<a href="./#953-認証">9.5.3 章</a>）</li>
 </ol>
 
 <h2 id="12-mac-の場合">1.2 Mac の場合</h2>
@@ -83,9 +83,10 @@
     <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code> bash pcenv-setup-all.sh
 </code></pre></div>    </div>
   </li>
-  <li>終了後、GitHub CLI の認証を済ませる
-    <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code> gh auth login
+  <li>終了後、GitHub CLI にログインしているか確認する
+    <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code> gh auth status
 </code></pre></div>    </div>
+    <p><code class="language-plaintext highlighter-rouge">Logged in to github.com</code> と表示されれば完了である。表示されない場合だけ <code class="language-plaintext highlighter-rouge">gh auth login</code> で認証する（<a href="./#953-認証">9.5.3 章</a>）</p>
   </li>
 </ol>
 
