@@ -284,8 +284,19 @@ GitHub CLI は、コマンドラインから GitHub を操作するツールで�
 
 ### 9.5.3 認証
 
-**この節は Windows / Mac 共通である。** インストール後に認証を済ませておく。
-Windows では **Ubuntu の中で**実行する。
+**この節は Windows / Mac 共通である。** Windows では **Ubuntu の中で**実行する。
+
+認証（ログイン）は一度済ませれば、その後は繰り返す必要がない。
+**まず、すでにログインしているかを確認する。**
+
+```
+gh auth status
+```
+
+`Logged in to github.com` と表示されれば、認証は済んでいる。**この節はここで終わりである。**
+`gh auth login` をやり直す必要はない。
+
+表示されない場合だけ、以下を実行してログインする。
 
 ```
 gh auth login
@@ -297,9 +308,4 @@ gh auth login
 4. 表示されたワンタイムコードをコピー
 5. ブラウザが自動で開くので、コードを入力して認証を完了する
 
-以下で確認できる。バージョン情報と `Logged in to github.com` が表示されれば完了である。
-
-```
-gh --version
-gh auth status
-```
+終わったら、もう一度 `gh auth status` を実行する。`Logged in to github.com` が表示されれば完了である。

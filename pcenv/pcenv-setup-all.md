@@ -24,7 +24,7 @@ github:
 **この後に手作業が 2 つ残る。** 片方は GUI 設定、もう片方はブラウザでの認証なので自動化していない。
 
 9. Docker Desktop の WSL 統合を確認する（[9.4 章](./#94-docker-desktop-の-wsl-統合を確認するwindows-のみ)）
-10. Ubuntu を開き、`gh auth login` で認証する（[9.5.3 章](./#953-認証)）
+10. Ubuntu を開き、GitHub CLI にログインしているか `gh auth status` で確認する。ログインしていない場合だけ `gh auth login` で認証する（[9.5.3 章](./#953-認証)）
 
 ## 1.2 Mac の場合
 
@@ -34,10 +34,11 @@ github:
     ```
     bash pcenv-setup-all.sh
     ```
-4. 終了後、GitHub CLI の認証を済ませる
+4. 終了後、GitHub CLI にログインしているか確認する
     ```
-    gh auth login
+    gh auth status
     ```
+    `Logged in to github.com` と表示されれば完了である。表示されない場合だけ `gh auth login` で認証する（[9.5.3 章](./#953-認証)）
 
 ## 1.3 仕上げ: VS Code の日本語化拡張をインストール
 
